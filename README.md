@@ -27,7 +27,6 @@ src/app/_components/
 - UserCard.jsx — renders paginated list of user cards; built for responsiveness; shows fallback messages per user field; wrapped with `ClientErrorBoundary`.
 - SearchBar.jsx — updates `filterQuery` within context; shows Clear button; handles disabled state when loading/error.
 - CompanyFilter.jsx — Dropdown with `All` option and Reset button; uses `companies` from provider.
-- Pagination.jsx — UI controls for paging (prev/next/first/last, page number, page size).
 - ClientErrorBoundary.jsx — client-side error boundary class component; resets on retry.
 - ErrorFallback.jsx — fallback UI used by `ClientErrorBoundary` with retry/discard actions.
 - (Optional) Skeleton/Loading components for Suspense fallbacks.
